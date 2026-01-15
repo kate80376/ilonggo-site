@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn Ilonggo – Speaking Practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff7f2;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    h1, h2 {
+      color: #7a2e2e;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    button {
+      background: #7a2e2e;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .answer {
+      display: none;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌺 Learn Ilonggo (Hiligaynon)</h1>
+  <p>This site is for people who <strong>understand Ilonggo but want to speak it confidently</strong>.</p>
+
+  <div class="card">
+    <h2>🗣️ Speaking Practice 1</h2>
+    <p><strong>Say this out loud in Ilonggo:</strong></p>
+    <p>I already ate.</p>
+    <button onclick="toggleAnswer('a1')">Show Answer</button>
+    <div id="a1" class="answer">Naka-kaon na ko.</div>
+  </div>
+
+  <div class="card">
+    <h2>🗣️ Speaking Practice 2</h2>
+    <p><strong>Say this out loud in Ilonggo:</strong></p>
+    <p>I’m going home.</p>
+    <button onclick="toggleAnswer('a2')">Show Answer</button>
+    <div id="a2" class="answer">Mauli na ko.</div>
+  </div>
+
+  <div class="card">
+    <h2>📘 Sentence Pattern</h2>
+    <p><strong>English:</strong> I + verb + already</p>
+    <p><strong>Ilonggo:</strong> naka- + verb + na + ko</p>
+    <p>Example: <em>Naka-tulog na ko</em> (I already slept)</p>
+  </div>
+
+  <div class="card">
+    <h2>🌱 Daily Tip</h2>
+    <p>Try speaking even if it feels wrong. Fluency comes from using it, not being perfect.</p>
+  </div>
+
+  <script>
+    function toggleAnswer(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === "none" ? "block" : "none";
+    }
+  </script>
+
+</body>
+</html>
